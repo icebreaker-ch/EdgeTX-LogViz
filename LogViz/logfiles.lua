@@ -1,4 +1,4 @@
-local LogFile = loadfile(LIB_DIR .. "logfile.lua")()
+local LogFile = loadScript(LIB_DIR .. "logfile.lua")()
 
 -- Class LogFiles
 local LOG_DIR = "/LOGS"

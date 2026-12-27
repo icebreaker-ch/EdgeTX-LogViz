@@ -44,15 +44,15 @@ To view the time stamp of the current cursor position, press ```Enter```
 
 
 ## Installation
-Copy the file ```LogViz.lua``` and the folder ```LogViz``` to the ```/SCRIPTS/TOOLS``` folder on the SD card.
+Copy the folder ```LogViz``` to the ```/SCRIPTS/TOOLS``` folder on the SD card.
 The directory structure should look like this afterwards:
 ```
 /SCRIPTS/TOOLS
-  Logviz.lua
   LogViz/
     button.lua
     logfile.lua
     logfiles.lua
+    main.lua
     selector.lua
 ```
 ## Known problems

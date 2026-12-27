@@ -1,10 +1,11 @@
+-- toolName = "TNS|LogViz|TNE"
 LIB_DIR = "/SCRIPTS/TOOLS/LogViz/"
 
-local Selector = loadfile(LIB_DIR .. "selector.lua")()
-local Button = loadfile(LIB_DIR .. "button.lua")()
-local LogFiles = loadfile(LIB_DIR .. "logfiles.lua")()
+local Selector = loadScript(LIB_DIR .. "selector.lua")()
+local Button = loadScript(LIB_DIR .. "button.lua")()
+local LogFiles = loadScript(LIB_DIR .. "logfiles.lua")()
 
-local VERSION_STRING = "v1.0.4"
+local VERSION_STRING = "v1.1.0"
 
 local LEFT = 1
 local FIXED_FONT_W = 5
