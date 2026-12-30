@@ -1,4 +1,4 @@
-#!/bin/bash -x
+#!/bin/bash
 TARGET_DIRS=("/data/Modellflug/EdgeTX/radios/Horus X10S/SDCARD/SCRIPTS/TOOLS/" \
 "/data/Modellflug/EdgeTX/radios/Radiomaster Zorro 4in1/SDCARD/SCRIPTS/TOOLS/" \
 "/data/Modellflug/EdgeTX/radios/Radiomaster Zorro ELRS/SDCARD/SCRIPTS/TOOLS/" \
