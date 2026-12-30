@@ -10,11 +10,6 @@
             "args": ["-r", "LogViz-v${input:version}.zip", "LogViz.lua", "LogViz"]
         },
         {
-            "label": "diff Zorro 4i1",
-            "type": "shell",
-            "command":  "meld ${workspaceFolder} /data/EdgeTX/Radios/Radiomaster\\ Zorro\\ 4in1/SDCARD/SCRIPTS/TOOLS/"
-        },
-        {
             "label": "distribute",
             "type": "shell",
             "command":  "${workspaceFolder}/.scripts/distribute.sh"
