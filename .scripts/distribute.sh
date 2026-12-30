@@ -7,5 +7,5 @@ TARGET_DIRS=("/data/Modellflug/EdgeTX/radios/Horus X10S/SDCARD/SCRIPTS/TOOLS/" \
 
 for TARGET in "${TARGET_DIRS[@]}"; do
     cp -v -R LogViz "$TARGET"
-    rm -v "${TARGET}"LogViz/*.luac
+    rm -v -f "${TARGET}"LogViz/*.luac
 done
